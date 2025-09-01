@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link rel="stylesheet" href="styles.css"/>
+    <title>HTML Doc</title>
+  </head>
+  <body>
+    <div id="container">
+      <nav id="navbar">
+          <header>HTML Doc</header>
+          <div>
+             <a href="#introduction" class="nav-link">Introduction</a>
+          <a href="#getting_started" class="nav-link">Getting Started</a>
+          <a href="#syntax_overview" class="nav-link">Syntax Overview</a>
+          <a href="#code_examples" class="nav-link">Code Examples</a>
+          <a href="#best_practices" class="nav-link">Best Practices</a>
+          </div>
+      </nav>
+    <main id="main-doc">
+      <section id="introduction" class="main-section">
+        <header>Introduction</header>
+         <p>
+           HTML (HyperText Markup Language) is the standard language 
+           used to create and structure content on the web.
+         </p>
+         <p>
+          It provides the basic building blocks for web pages, such as text, 
+          images, links, and multimedia elements.
+          </p>
+          <p>Every website you visit is built on HTML, often combined with CSS 
+            for styling and JavaScript for interactivity.
+          </p>
+      </section>
+      <section id="getting_started" class="main-section">
+        <header>Getting Started</header>
+        <p>
+          To start using HTML, you only need a simple
+           text editor and a web browser.
+        </p>
+        <p>
+          Create a file with the extension <code>.html</code> 
+          and write your code inside it.
+        </p>
+        <p>Save the file and open it in your browser
+           to see the result.
+        </p>
+        <p>This is the easiest way to begin experimenting 
+          with HTML.
+        </p>
+        <p>Basic HTML document structure:</p>
+        <pre><code>
+            &lt;!DOCTYPE html&gt;
+            &lt;html&gt;
+              &lt;head&gt;
+                &lt;title&gt;My First Page&lt;/title&gt;
+              &lt;/head&gt;
+              &lt;body&gt;
+                &lt;h1&gt;Hello, World!&lt;/h1&gt;
+              &lt;/body&gt;
+            &lt;/html&gt;
+        </code></pre>
+      </section>
+      <section id="syntax_overview" class="main-section">
+        <header>Syntax Overview</header>
+        <p>HTML uses <strong>tags</strong> to define elements. Tags are written inside angle brackets <code>&lt; &gt;</code>. Most tags come in pairs: an opening tag and a closing tag.</p>
+        <ul>
+          <li><code>&lt;p&gt;...&lt;/p&gt;</code> defines a paragraph.</li>
+          <li><code>&lt;h1&gt;...&lt;/h1&gt;</code> defines a main heading.</li>
+          <li><code>&lt;a href="..."&gt;...&lt;/a&gt;</code> defines a hyperlink.</li>
+          <li><code>&lt;img src="..." alt="..." /&gt;</code> embeds an image.</li>
+        </ul>
+      </section>
+      <section id="code_examples" class="main-section">
+        <header>Code Examples</header>
+         <p>
+           Here are a few useful examples of HTML in action:
+         </p>
+         <pre><code>
+&lt;h1&gt;Welcome to My Website&lt;/h1&gt;
+&lt;p&gt;This is a paragraph of text.&lt;/p&gt;
+
+&lt;a href="https://example.com"&gt;Visit Example&lt;/a&gt;
+
+&lt;img src="image.jpg" alt="A description of the image"&gt;
+    </code></pre>
+      </section>
+      <section id="best_practices" class="main-section">
+        <header>Best Practices</header>
+        <ul>
+          <li>Always use semantic HTML tags to describe content meaningfully (e.g., use <code>&lt;header&gt;</code>, <code>&lt;footer&gt;</code>, <code>&lt;article&gt;</code>).</li>
+          <li>Use <code>alt</code> attributes for images to improve accessibility.</li>
+          <li>Keep your code clean and properly indented.</li>
+          <li>Validate your HTML to avoid errors and ensure browser compatibility.</li>
+        </ul>
+      </section>
+    </main>
+    </div>
+  </body>
+</html>
